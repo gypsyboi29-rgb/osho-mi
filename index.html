@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Osho Mi</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lora:ital,wght@0,400;1,400&display=swap');
+
+        :root {
+            --lavender: #f3e5f5;
+            --pink: #fce4ec;
+            --deep-purple: #6a1b9a;
+            --heart-color: #f06292;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, var(--lavender), var(--pink));
+            font-family: 'Lora', serif;
+            color: #4a4a4a;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Floating Hearts */
+        .heart {
+            position: fixed;
+            color: var(--heart-color);
+            font-size: 20px;
+            z-index: 1;
+            bottom: -10%;
+            animation: float 10s linear infinite;
+            opacity: 0.6;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+        }
+
+        .container {
+            max-width: 750px;
+            background: rgba(255, 255, 255, 0.9);
+            margin: 40px 20px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            backdrop-filter: blur(10px);
+            z-index: 10;
+            border: 2px solid white;
+            text-align: left;
+        }
+
+        .header-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: var(--deep-purple);
+            font-size: 3.2rem;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        p {
+            line-height: 1.8;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            white-space: pre-line;
+        }
+
+        .highlight {
+            color: #ad1457;
+            font-weight: bold;
+        }
+
+        .proposal-box {
+            text-align: center;
+            background: #fffafa;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+            border: 1px dashed var(--deep-purple);
+        }
+
+        .question {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: var(--deep-purple);
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.9rem;
+            margin-top: 30px;
+            font-style: italic;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 6 + 's';
+            heart.style.fontSize = Math.random() * 20 + 10 + 'px';
+            document.body.appendChild(heart);
+            setTimeout(() => { heart.remove(); }, 9000);
+        }
+        setInterval(createHeart, 400);
+    </script>
+
+    <div class="container">
+        <img src="https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?q=80&w=1000&auto=format&fit=crop" class="header-image" alt="Love Theme">
+
+        <h1>Osho mi, Iwo ni mofe</h1>
+        
+        <p>Dear Osho mi,
+        
+        I genuinely am not the best when it comes to communicating my feelings and expressing my emotions in the healthiest way. But I try. This is me trying. I realised I needed more pauses and sometimes to sit with my feelings, look at the facts, and gather my thoughts. I should have done that more times than I stressed you last year. Pele baby mi. That’s why I decided to write this down.
+
+        If it was ever in doubt how much I’m into you, this is to clear the air. You are the one <span class="highlight">constant thing</span> that has been on my mind and in my heart. I’ve tried to push these feelings aside before, but they always find their way back to you. I don’t want a version of my life that doesn’t have you in it.
+
+        I once thought maybe that was what I needed, to get you out, especially since I was unsure of my place in your life. It crossed my mind that you didn’t want to be with me and that maybe I was a bother to you. I tried to stay away. I thought it would help me. But I failed. Every passing day, you were on my mind. Then I realised that it wasn’t ordinary. You should honestly be arrested for casting a spell on me.
+
+        And yet, I’m grateful to God that our paths crossed and for the day you came to the earth. Thank you, Jesus.
+
+        In the same mood of appreciation, I want to say a few things about your qualities. I believe beauty was coined prehistorically because of you. Your radiant eyes, your beautiful dark skin, your full brows, your amazing hair, your short height, your soft hands. You’re honestly stunning in ways I sometimes don’t even know how to explain. God really took His time with you. Exquisite, first-class serving.
+
+        I’d also give it to you because regardless of how much we fight, you’re such a sweet girl, caring, considerate, loving, and a great chef too. I love how determined you are. It’s also a big plus for me that you can sing and play the piano, even the sax.
+
+        I couldn’t care less for any other person. But you? If there’s anyone I want to take a chance on, it’s you. It isn’t a hard decision because my heart decided a long time ago. I’ve been met with advances from different women, but you remain my finest and first choice.
+
+        I’ve even caught myself talking about you to my family. It made me realise that I don’t just want you to be someone I talk about, I want you to be someone I proudly introduce as mine. It is my desire that you move from being a topic of discussion to being the woman I formally introduce to my family and my people as my own. I’d like to say as my wife someday, but first, as my girlfriend.</p>
+
+        <div class="proposal-box">
+            <div class="question">So if you’d do me the honour, what do you say to being my girlfriend?</div>
+        </div>
+
+        <footer>
+            I’m looking forward to Friday... laughing, talking, and making memories together.
+        </footer>
+    </div>
+
+</body>
+</html>
